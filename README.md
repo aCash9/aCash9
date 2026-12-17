@@ -11,7 +11,6 @@
 
 </div>
 
-## Hey, I'm Akash.
 
 I'm a software engineer at Lowe's, building for iOS by day
 and exploring ideas across mobile, desktop and AI in my own time.
