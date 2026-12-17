@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220">
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#181b2b"/>
+      <stop offset="1" stop-color="#292845"/>
+    </linearGradient>
+    <linearGradient id="line" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#a7a1fc"/>
+      <stop offset="1" stop-color="#f9ac8d"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="838" height="218" rx="22" fill="url(#background)" stroke="#565274"/>
+  <g fill="none" stroke="url(#line)" stroke-width="2">
+    <circle cx="711" cy="110" r="68" opacity=".35"/>
+    <circle cx="711" cy="110" r="49" opacity=".6"/>
+    <ellipse cx="711" cy="110" rx="85" ry="26" transform="rotate(-32 711 110)"/>
+  </g>
+  <circle cx="752" cy="59" r="5" fill="#f9ac8d"/>
+  <circle cx="665" cy="126" r="4" fill="#a7a1fc"/>
+  <path d="M780 136v16m-8-8h16" stroke="#f9ac8d" stroke-width="2" stroke-linecap="round"/>
+  <text x="47" y="112" fill="#fff9f3" font-family="system-ui, sans-serif" font-weight="700" font-size="49">Akash Srivastava</text>
+  <text x="50" y="151" fill="#ccc7eb" font-family="system-ui, sans-serif" font-size="21">Mobile apps · AI tools · the occasional side quest</text>
+</svg>
