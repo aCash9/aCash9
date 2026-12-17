@@ -1,23 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220">
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="403" viewBox="0 0 800 215" role="img" aria-labelledby="title desc">
+  <title id="title">Akash Srivastava</title>
+  <desc id="desc">Software engineer in India. Building software I wish already existed. Mobile, AI and developer tools.</desc>
   <defs>
-    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#181b2b"/>
-      <stop offset="1" stop-color="#292845"/>
-    </linearGradient>
-    <linearGradient id="line" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#a7a1fc"/>
-      <stop offset="1" stop-color="#f9ac8d"/>
-    </linearGradient>
+    <clipPath id="clip"><rect width="800" height="215" rx="5"/></clipPath>
+    <pattern id="grid" width="20" height="22" patternUnits="userSpaceOnUse" x="490"><path d="M 20 0 H 0 V 22" fill="none" stroke="#fff" stroke-opacity=".055" stroke-width=".8"/></pattern>
   </defs>
-  <rect x="1" y="1" width="838" height="218" rx="22" fill="url(#background)" stroke="#565274"/>
-  <g fill="none" stroke="url(#line)" stroke-width="2">
-    <circle cx="711" cy="110" r="68" opacity=".35"/>
-    <circle cx="711" cy="110" r="49" opacity=".6"/>
-    <ellipse cx="711" cy="110" rx="85" ry="26" transform="rotate(-32 711 110)"/>
+  <g clip-path="url(#clip)">
+    <rect width="800" height="215" fill="#141518"/>
+    <rect x="490" width="310" height="215" fill="url(#grid)"/>
+    <path d="M490 0V215" stroke="#ffffff" stroke-opacity=".055"/>
+    <text x="37" y="39" fill="#969aa1" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" letter-spacing="3">SOFTWARE ENGINEER / INDIA</text>
+    <text x="34" y="111" fill="#f1f1ed" font-family="Arial, Helvetica, sans-serif" font-size="47" font-weight="700" letter-spacing="-2">Akash Srivastava.</text>
+    <text x="37" y="148" fill="#a3a6ad" font-family="Arial, Helvetica, sans-serif" font-size="15">Building software I wish already existed.</text>
+    <text x="37" y="190" fill="#777d85" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="10" letter-spacing="2">MOBILE · AI · DEVELOPER TOOLS</text>
+    <g transform="translate(670 106)" fill="none" stroke="#777d85" stroke-width="1">
+      <rect x="-49" y="-49" width="98" height="98" transform="rotate(45)" opacity=".3"/>
+      <rect x="-37" y="-37" width="74" height="74" transform="rotate(30)" opacity=".5"/>
+      <rect x="-25" y="-25" width="50" height="50" transform="rotate(15)" opacity=".8"/>
+      <rect x="-13" y="-13" width="26" height="26"/>
+      <circle r="3" fill="#e3e4df"/>
+    </g>
   </g>
-  <circle cx="752" cy="59" r="5" fill="#f9ac8d"/>
-  <circle cx="665" cy="126" r="4" fill="#a7a1fc"/>
-  <path d="M780 136v16m-8-8h16" stroke="#f9ac8d" stroke-width="2" stroke-linecap="round"/>
-  <text x="47" y="112" fill="#fff9f3" font-family="system-ui, sans-serif" font-weight="700" font-size="49">Akash Srivastava</text>
-  <text x="50" y="151" fill="#ccc7eb" font-family="system-ui, sans-serif" font-size="21">Mobile apps · AI tools · the occasional side quest</text>
 </svg>
