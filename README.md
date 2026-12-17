@@ -5,7 +5,7 @@
 
 <br />
 
-[LinkedIn](https://linkedin.com/in/akash-srivastava-042385229)
+[LinkedIn](srivastava-akash-hello)
 &nbsp;·&nbsp;
 [Email](mailto:srivastava.akash.ak@gmail.com)
 
